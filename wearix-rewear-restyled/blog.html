@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog - WEARIX</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Announcement Bar -->
+    <div class="announcement-bar">
+        <div class="announcement-track">
+            <span>Free shipping on orders over $150 · New editorial drop now live · Premium tailoring, modern wearability · Free shipping on orders over $150 · New editorial drop now live · Premium tailoring, modern wearability · </span>
+            <span>Free shipping on orders over $150 · New editorial drop now live · Premium tailoring, modern wearability · Free shipping on orders over $150 · New editorial drop now live · Premium tailoring, modern wearability · </span>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html">WEARIX</a>
+            </div>
+            <div class="nav-menu" id="navMenu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="shop.html" class="nav-link">Shop</a>
+                <a href="blog.html" class="nav-link active">Blog</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </div>
+            <div class="nav-actions">
+                <button class="btn-primary">Get Started</button>
+                <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero hero-blog">
+        <div class="hero-background">
+            <img src="assets/images/hero-moody-studio.jpg" alt="Fashion inspiration">
+        </div>
+        <div class="hero-content">
+            <h1 class="hero-title">The craft behind<br>every single stitch</h1>
+            <p class="hero-subtitle">Insights, stories, and style guides from the WEARIX editorial team</p>
+        </div>
+    </section>
+
+    <!-- Category Filter -->
+    <section class="filter-section">
+        <div class="container">
+            <div class="filter-tabs">
+                <button class="filter-tab active" data-category="all">All Articles</button>
+                <button class="filter-tab" data-category="style">Style Guide</button>
+                <button class="filter-tab" data-category="trends">Trends</button>
+                <button class="filter-tab" data-category="stories">Brand Stories</button>
+                <button class="filter-tab" data-category="care">Care Tips</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Grid -->
+    <section class="blog-section">
+        <div class="container">
+            <div class="blog-grid">
+                <!-- Article 1 -->
+                <div class="blog-card" data-category="style">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=800&q=80" alt="How to master the art of minimalist street style">
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-category">Style Guide</span>
+                            <span class="blog-date">Apr 15, 2026</span>
+                            <span class="blog-read">5 min read</span>
+                        </div>
+                        <h3 class="blog-title">How to master the art of minimalist street style</h3>
+                        <p class="blog-excerpt">Discover the secrets to creating effortlessly chic looks with a capsule wardrobe that works for any occasion.</p>
+                    </div>
+                </div>
+
+                <!-- Article 2 -->
+                <div class="blog-card" data-category="trends">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=800&q=80" alt="Spring essentials: what's trending">
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-category">Trends</span>
+                            <span class="blog-date">Apr 12, 2026</span>
+                            <span class="blog-read">4 min read</span>
+                        </div>
+                        <h3 class="blog-title">Spring essentials: what's trending for the new season</h3>
+                        <p class="blog-excerpt">From oversized blazers to tailored trousers, explore the key pieces defining this season's aesthetic.</p>
+                    </div>
+                </div>
+
+                <!-- Article 3 -->
+                <div class="blog-card" data-category="care">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1445205170230-053b83016050?w=800&q=80" alt="Premium fabric care guide">
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-category">Care Tips</span>
+                            <span class="blog-date">Apr 10, 2026</span>
+                            <span class="blog-read">6 min read</span>
+                        </div>
+                        <h3 class="blog-title">Premium fabric care: keeping your pieces timeless</h3>
+                        <p class="blog-excerpt">Expert tips on washing, storing, and maintaining your premium wardrobe for years to come.</p>
+                    </div>
+                </div>
+
+                <!-- Article 4 -->
+                <div class="blog-card" data-category="stories">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1558769132-cb1aea1c8347?w=800&q=80" alt="Behind the collection">
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-category">Brand Stories</span>
+                            <span class="blog-date">Apr 8, 2026</span>
+                            <span class="blog-read">7 min read</span>
+                        </div>
+                        <h3 class="blog-title">Behind the collection: designing with intention</h3>
+                        <p class="blog-excerpt">An inside look at how our design team creates pieces that balance form, function, and timeless appeal.</p>
+                    </div>
+                </div>
+
+                <!-- Article 5 -->
+                <div class="blog-card" data-category="style">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=800&q=80" alt="Layering techniques">
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-category">Style Guide</span>
+                            <span class="blog-date">Apr 5, 2026</span>
+                            <span class="blog-read">5 min read</span>
+                        </div>
+                        <h3 class="blog-title">Layering techniques for transitional weather</h3>
+                        <p class="blog-excerpt">Master the art of layering with our guide to creating depth and dimension in your outfits.</p>
+                    </div>
+                </div>
+
+                <!-- Article 6 -->
+                <div class="blog-card" data-category="trends">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1467043198406-dc953a3defa0?w=800&q=80" alt="Sustainable fashion movement">
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-category">Trends</span>
+                            <span class="blog-date">Apr 3, 2026</span>
+                            <span class="blog-read">8 min read</span>
+                        </div>
+                        <h3 class="blog-title">The fashion industry's shift toward sustainability</h3>
+                        <p class="blog-excerpt">Exploring how conscious consumption and ethical production are reshaping modern fashion.</p>
+                    </div>
+                </div>
+
+                <!-- Article 7 -->
+                <div class="blog-card" data-category="style">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1487222477894-8943e31ef7b2?w=800&q=80" alt="Wardrobe essentials">
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-category">Style Guide</span>
+                            <span class="blog-date">Apr 1, 2026</span>
+                            <span class="blog-read">6 min read</span>
+                        </div>
+                        <h3 class="blog-title">10 wardrobe essentials every closet needs</h3>
+                        <p class="blog-excerpt">Build a foundation of versatile pieces that work seamlessly together for endless styling options.</p>
+                    </div>
+                </div>
+
+                <!-- Article 8 -->
+                <div class="blog-card" data-category="stories">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1441984904996-e0b6ba687e04?w=800&q=80" alt="Craftsmanship">
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-category">Brand Stories</span>
+                            <span class="blog-date">Mar 28, 2026</span>
+                            <span class="blog-read">7 min read</span>
+                        </div>
+                        <h3 class="blog-title">The artisans behind your favorite pieces</h3>
+                        <p class="blog-excerpt">Meet the skilled craftspeople who bring precision and passion to every stitch and seam.</p>
+                    </div>
+                </div>
+
+                <!-- Article 9 -->
+                <div class="blog-card" data-category="care">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1620799140188-3b2a02fd9a77?w=800&q=80" alt="Shoe care">
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-category">Care Tips</span>
+                            <span class="blog-date">Mar 25, 2026</span>
+                            <span class="blog-read">5 min read</span>
+                        </div>
+                        <h3 class="blog-title">The definitive guide to leather shoe care</h3>
+                        <p class="blog-excerpt">Keep your premium leather footwear looking pristine with these essential maintenance techniques.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Community Gallery -->
+    <section class="community-section">
+        <div class="container">
+            <div class="community-icon">◆</div>
+            <h2 class="community-title">See our community<br>in modern silhouettes</h2>
+            <p class="community-text">Join thousands of style enthusiasts who trust WEARIX for their everyday wardrobe. Share your looks with #WearixStyle</p>
+            <button class="btn-primary-large">Join the Community</button>
+        </div>
+        <div class="community-gallery">
+            <div class="gallery-track">
+                <div class="gallery-item">
+                    <img src="assets/images/studio-white.jpg" alt="Community member">
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/images/textured-knitted-shirt.jpg" alt="Community member">
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/images/editorial-blazer.jpg" alt="Community member">
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/images/sharp-tailored-blazer.jpg" alt="Community member">
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/images/hero-moody-studio.jpg" alt="Community member">
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/images/leather-bomber-jacket.jpg" alt="Community member">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter-section">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2 class="newsletter-title">Subscribe to<br>our news letter</h2>
+                <div class="newsletter-form">
+                    <input type="email" placeholder="Enter your email" class="newsletter-input">
+                    <button class="btn-white-pill">Subscribe</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col footer-brand">
+                    <h3>WEARIX</h3>
+                    <p>Timeless fashion pieces crafted with precision and care. Elevating your everyday wardrobe since 2020.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link">Instagram</a>
+                        <a href="#" class="social-link">Twitter</a>
+                        <a href="#" class="social-link">Facebook</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="shop.html">Shop</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Follow us</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Instagram</a></li>
+                        <li><a href="#">Twitter</a></li>
+                        <li><a href="#">Facebook</a></li>
+                        <li><a href="#">Pinterest</a></li>
+                        <li><a href="#">LinkedIn</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Get in touch</h4>
+                    <ul class="footer-links">
+                        <li><a href="mailto:hello@wearix.com">hello@wearix.com</a></li>
+                        <li><a href="tel:+1234567890">+1 (234) 567-890</a></li>
+                        <li>123 Fashion Ave<br>New York, NY 10001</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-wordmark">
+                <h2>WEARIX</h2>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

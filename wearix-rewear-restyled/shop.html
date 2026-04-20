@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop - WEARIX</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Announcement Bar -->
+    <div class="announcement-bar">
+        <div class="announcement-track">
+            <span>Free shipping on orders over $150 · New editorial drop now live · Premium tailoring, modern wearability · Free shipping on orders over $150 · New editorial drop now live · Premium tailoring, modern wearability · </span>
+            <span>Free shipping on orders over $150 · New editorial drop now live · Premium tailoring, modern wearability · Free shipping on orders over $150 · New editorial drop now live · Premium tailoring, modern wearability · </span>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html">WEARIX</a>
+            </div>
+            <div class="nav-menu" id="navMenu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="shop.html" class="nav-link active">Shop</a>
+                <a href="blog.html" class="nav-link">Blog</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </div>
+            <div class="nav-actions">
+                <button class="btn-primary">Get Started</button>
+                <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero hero-shop">
+        <div class="hero-background">
+            <img src="assets/images/hero-trench-editorial.jpg" alt="Fashion collection">
+        </div>
+        <div class="hero-content">
+            <h1 class="hero-title">Elevate your daily<br>wardrobe with ease</h1>
+            <p class="hero-subtitle">Discover premium pieces designed to seamlessly integrate into your lifestyle</p>
+        </div>
+    </section>
+
+    <!-- Category Filter -->
+    <section class="filter-section">
+        <div class="container">
+            <div class="filter-tabs">
+                <button class="filter-tab active" data-category="all">All Products</button>
+                <button class="filter-tab" data-category="shirts">Shirts</button>
+                <button class="filter-tab" data-category="pants">Pants</button>
+                <button class="filter-tab" data-category="jackets">Jackets</button>
+                <button class="filter-tab" data-category="shoes">Shoes</button>
+                <button class="filter-tab" data-category="accessories">Accessories</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Grid -->
+    <section class="products-section">
+        <div class="container">
+            <div class="products-grid">
+                <!-- Product 1 -->
+                <div class="product-card" data-category="shirts">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?w=600&q=80" alt="Premium Cotton Shirt">
+                        <button class="wishlist-btn">♡</button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Premium Cotton Shirt</h3>
+                        <p class="product-price">$89.00</p>
+                        <div class="product-rating">★★★★★</div>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card" data-category="jackets">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?w=600&q=80" alt="Classic Denim Jacket">
+                        <button class="wishlist-btn">♡</button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Classic Denim Jacket</h3>
+                        <p class="product-price">$129.00</p>
+                        <div class="product-rating">★★★★★</div>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card" data-category="pants">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?w=600&q=80" alt="Tailored Trousers">
+                        <button class="wishlist-btn">♡</button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Tailored Trousers</h3>
+                        <p class="product-price">$109.00</p>
+                        <div class="product-rating">★★★★☆</div>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="product-card" data-category="shirts">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=600&q=80" alt="Linen Blend Shirt">
+                        <button class="wishlist-btn">♡</button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Linen Blend Shirt</h3>
+                        <p class="product-price">$79.00</p>
+                        <div class="product-rating">★★★★★</div>
+                    </div>
+                </div>
+
+                <!-- Product 5 -->
+                <div class="product-card" data-category="shoes">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1603808033192-082d6919d3e1?w=600&q=80" alt="Leather Sneakers">
+                        <button class="wishlist-btn">♡</button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Leather Sneakers</h3>
+                        <p class="product-price">$149.00</p>
+                        <div class="product-rating">★★★★★</div>
+                    </div>
+                </div>
+
+                <!-- Product 6 -->
+                <div class="product-card" data-category="jackets">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3?w=600&q=80" alt="Wool Overcoat">
+                        <button class="wishlist-btn">♡</button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Wool Overcoat</h3>
+                        <p class="product-price">$259.00</p>
+                        <div class="product-rating">★★★★★</div>
+                    </div>
+                </div>
+
+                <!-- Product 7 -->
+                <div class="product-card" data-category="pants">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1473966968600-fa801b869a1a?w=600&q=80" alt="Slim Fit Jeans">
+                        <button class="wishlist-btn">♡</button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Slim Fit Jeans</h3>
+                        <p class="product-price">$99.00</p>
+                        <div class="product-rating">★★★★☆</div>
+                    </div>
+                </div>
+
+                <!-- Product 8 -->
+                <div class="product-card" data-category="accessories">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=600&q=80" alt="Leather Messenger Bag">
+                        <button class="wishlist-btn">♡</button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Leather Messenger Bag</h3>
+                        <p class="product-price">$189.00</p>
+                        <div class="product-rating">★★★★★</div>
+                    </div>
+                </div>
+
+                <!-- Product 9 -->
+                <div class="product-card" data-category="shirts">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1602810319250-971d62e889f3?w=600&q=80" alt="Oxford Shirt">
+                        <button class="wishlist-btn">♡</button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Oxford Shirt</h3>
+                        <p class="product-price">$85.00</p>
+                        <div class="product-rating">★★★★★</div>
+                    </div>
+                </div>
+
+                <!-- Product 10 -->
+                <div class="product-card" data-category="jackets">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=600&q=80" alt="Bomber Jacket">
+                        <button class="wishlist-btn">♡</button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Bomber Jacket</h3>
+                        <p class="product-price">$139.00</p>
+                        <div class="product-rating">★★★★☆</div>
+                    </div>
+                </div>
+
+                <!-- Product 11 -->
+                <div class="product-card" data-category="shoes">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1533867617858-e7b97e060509?w=600&q=80" alt="Chelsea Boots">
+                        <button class="wishlist-btn">♡</button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Chelsea Boots</h3>
+                        <p class="product-price">$169.00</p>
+                        <div class="product-rating">★★★★★</div>
+                    </div>
+                </div>
+
+                <!-- Product 12 -->
+                <div class="product-card" data-category="accessories">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1523772354886-34a1dc2f72e7?w=600&q=80" alt="Leather Belt">
+                        <button class="wishlist-btn">♡</button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Leather Belt</h3>
+                        <p class="product-price">$59.00</p>
+                        <div class="product-rating">★★★★★</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Community Gallery -->
+    <section class="community-section">
+        <div class="container">
+            <div class="community-icon">◆</div>
+            <h2 class="community-title">See our community<br>in modern silhouettes</h2>
+            <p class="community-text">Join thousands of style enthusiasts who trust WEARIX for their everyday wardrobe. Share your looks with #WearixStyle</p>
+            <button class="btn-primary-large">Join the Community</button>
+        </div>
+        <div class="community-gallery">
+            <div class="gallery-track">
+                <div class="gallery-item">
+                    <img src="assets/images/studio-white.jpg" alt="Community member">
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/images/textured-knitted-shirt.jpg" alt="Community member">
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/images/editorial-blazer.jpg" alt="Community member">
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/images/sharp-tailored-blazer.jpg" alt="Community member">
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/images/hero-moody-studio.jpg" alt="Community member">
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/images/leather-bomber-jacket.jpg" alt="Community member">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter-section">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2 class="newsletter-title">Subscribe to<br>our news letter</h2>
+                <div class="newsletter-form">
+                    <input type="email" placeholder="Enter your email" class="newsletter-input">
+                    <button class="btn-white-pill">Subscribe</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col footer-brand">
+                    <h3>WEARIX</h3>
+                    <p>Timeless fashion pieces crafted with precision and care. Elevating your everyday wardrobe since 2020.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link">Instagram</a>
+                        <a href="#" class="social-link">Twitter</a>
+                        <a href="#" class="social-link">Facebook</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="shop.html">Shop</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Follow us</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Instagram</a></li>
+                        <li><a href="#">Twitter</a></li>
+                        <li><a href="#">Facebook</a></li>
+                        <li><a href="#">Pinterest</a></li>
+                        <li><a href="#">LinkedIn</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Get in touch</h4>
+                    <ul class="footer-links">
+                        <li><a href="mailto:hello@wearix.com">hello@wearix.com</a></li>
+                        <li><a href="tel:+1234567890">+1 (234) 567-890</a></li>
+                        <li>123 Fashion Ave<br>New York, NY 10001</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-wordmark">
+                <h2>WEARIX</h2>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
